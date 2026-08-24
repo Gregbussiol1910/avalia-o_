@@ -1,0 +1,7 @@
+Cadastro de Produtos
+
+83243
+carregador tipo C 
+Eletronicos
+R$ 20,00
+10000
